@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agenda de Turnos | WhatsApp Booking</title>
+    <meta name="description" content="Agenda tu turno de manera rápida y sencilla a través de WhatsApp.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <main class="container">
+        <header class="header">
+            <h1>Agenda de Turnos</h1>
+            <p>Reserva tu lugar de lunes a viernes</p>
+        </header>
+
+        <section class="glass-card">
+            <form id="booking-form">
+                <div class="form-group">
+                    <label for="full-name">Nombre Completo</label>
+                    <input type="text" id="full-name" placeholder="Ej: Juan Pérez" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="date-picker">Selecciona una Fecha</label>
+                    <input type="date" id="date-picker" required>
+                </div>
+
+                <div class="slots-container" id="slots-container">
+                    <label>Horarios Disponibles</label>
+                    <div class="slots-grid" id="slots-grid">
+                        <p class="placeholder-text">Por favor, selecciona una fecha primero.</p>
+                    </div>
+                </div>
+
+                <button type="submit" id="submit-btn" disabled>
+                    Agendar por WhatsApp
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+                </button>
+            </form>
+        </section>
+
+        <footer class="footer">
+            <p>© 2026 Reservas Web</p>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
